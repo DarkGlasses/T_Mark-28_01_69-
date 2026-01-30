@@ -81,9 +81,7 @@ const Orders = () => {
                     <p className='text-red-600'>{error}</p>
                 )}                
 
-                <div className="bg-orange-50 border border-orange-200 rounded-lg p-4">
                     <p className="text-gray-700 flex items-center gap-2">
-                        <i className="bi bi-info-circle-fill text-orange-600"></i>
                     </p>
                     <p className="text-gray-600 text-sm mt-2 ml-6">
                     {!loading && !error &&(
@@ -110,7 +108,6 @@ const Orders = () => {
                     )
                     }
                     </p>
-                </div>
             </div>
         </div>
     )
